@@ -120,6 +120,15 @@ Resupply box for Mule
 Resupply fuel tank for Mule
 
 ##    RocketPod = 22
+
+Explosive rocket launcher, contains 20 rockets. Lots of fun but can be tricky to aim.
+
+Like missiles, it also triggers flare launchers.  
+
+Rockets can sometimes malfunction and veer off target significantly.
+
+CIWS does not seem to try to intercept these, but they may just be too fast.
+
 ##    SmallCam = 40
 ##    SmokeBomb = 83
 ##    SmokeTrail = 84
