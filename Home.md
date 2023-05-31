@@ -10,6 +10,7 @@ This wiki is intended to serve as a reference for anyone working on [mods](https
  * [[Control screens and Lua mods]]
  * [[Missile Physics]]
 
- * [[Mod Reference/Game Objects]]
+ * Mod Reference
+   * [[Mod Reference Units]]
 
 ***
