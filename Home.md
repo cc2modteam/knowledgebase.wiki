@@ -11,6 +11,7 @@ This wiki is intended to serve as a reference for anyone working on [mods](https
  * [[Missile Physics]]
 
  * Mod Reference
-   * [[Mod Reference Units]]
+   * [[Mod Reference Units]] - ships, aircraft, vehicles etc
+   * [[Mod Reference Attachments]] - cameras, turrets, guns, utility pods
 
 ***
