@@ -24,9 +24,13 @@ The player carrier.
 8 x air unit bays
 1 x lifeboat bay
 
+The carrier is special in that air and ground units can be embarked/unloaded. It can also re-supply ships with fuel and ammunition.
+
 ## Droid = 97
 
 Combat droids deployed by the MULE
+
+Droids actually have 2x high-repeat 30mm guns that seem to deal MUCH more damage than the 40mm gun.
 
 ## Jetty = 64
 
@@ -34,7 +38,7 @@ This is actually called "drydock" in the Lua.  It is where your main carrier is 
 
 ## Lifeboat = 57
 
-The little orange escape pod on the port side of your Carrier.  Through scripting you can deploy it
+The little orange escape pod on the port side of your Carrier.  Through scripting you can deploy it but it cannot (yet) be driven around.
 
 ## Manta = 10
 
@@ -44,7 +48,7 @@ Fast jet, 4 weapon hardpoints, 1 aircraft camera, 1 AWACS, 2 utility points.
 
 Ground support unit, 6 "special" resupply boxes.  
 
-The Mule can re-supply fuel, IR missiles and ammunition to ground units and ships but sadly not aircraft.
+The Mule can re-supply fuel, IR missiles and ammunition to ground units (and ships I think - bredroll) but sadly not aircraft.
 
 ## Needlefish = 77
 
