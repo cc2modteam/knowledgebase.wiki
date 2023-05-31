@@ -2,6 +2,8 @@
 
 CC2's mod system works by replacing individual files.  You cannot enable two mods if they both contain the same file (eg the same lua script, game object mesh, sound or 3d shader etc)
 
+## CC2 Mod Capability
+
 Most mods are concerned with how the various control screens on the carrier work.  Some alter the various vehicle HUD camera behaviours.
 
 A not-exhaustive snapshot of some of the things people have managed to mod include:
@@ -28,4 +30,12 @@ A not-exhaustive snapshot of some of the things people have managed to mod inclu
    * New 3d models for units
    * New weapon sound effects
 
+## Limitations
 
+Things that we cannot do (yet) that often are requested.
+
+* Change weapon ammo capacity
+* Change weapon damage
+* Change unit hitpoints/fuel capacity
+* Create new units
+* Land aircraft on islands / barges / needlefish
