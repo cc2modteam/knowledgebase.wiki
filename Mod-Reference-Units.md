@@ -1,6 +1,4 @@
-# Game Objects
-
-These are mostly (but not always) controllable units or hardpoint attachments.
+# Game Objects - Units
 
 See [cc2me/savedata/constants.py#L73](https://github.com/cc2modteam/cc2me/blob/master/cc2me/savedata/constants.py#L73)
 
