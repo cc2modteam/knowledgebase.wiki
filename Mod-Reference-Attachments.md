@@ -8,6 +8,9 @@ Aircraft Radar.
 
 ##    AirObsCam = 39
 ##    BattleDroids = 100
+
+Mule deployable droid box.
+
 ##    Bomb0 = 31
 ##    Bomb1 = 32
 ##    Bomb2 = 33
@@ -35,11 +38,25 @@ Aircraft drop tank
 ##    Gun30mm = 17
 ##    Gun40mm = 85
 ##    MissileAA = 36
+
+Single AA missile hardpoint.
+
 ##    MissileAALauncher = 27
+
+Warship AA missile launcher, sadly only works when mounted on Needlefish, Swordfish or the carrier (and powered on) When mounted on a land turret or ground unit, it never fires.
+
 ##    MissileIR = 34
 ##    MissileIRLauncher = 25
+
+Re-loadable IR missile launcher (has a magazine for 4 missiles).  Often seen on Seals, Walrus and Ground Turrets.
+
 ##    MissileLaser = 35
 ##    MissileTV = 72
+
+Player controllable guided missile, similar in spirit to the Wire-Guided missile of CC1 or the AGM-65 Maverick missile.
+
+Like other missiles, it triggers flare launchers but is not otherwise impacted by them.
+
 ##    Noisemaker = 73
 ##    ObsCam = 37
 ##    Radar = 81
@@ -81,3 +98,6 @@ Resupply fuel tank for Mule
 ##    ShipTorpedo = 75
 ##    VirusBot = 23
 ##    Autocannon = 99
+
+20mm gun used on aircraft.  Very accurate, deadly.
+
