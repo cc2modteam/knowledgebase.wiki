@@ -9,3 +9,5 @@ Some of the things that can be done by editing the save files are:
 * Modify the carrier and island inventory
 * Change island production types
 * Change island biomes
+
+There exists a prototype map editor with significant limitations - https://github.com/cc2modteam/cc2me
