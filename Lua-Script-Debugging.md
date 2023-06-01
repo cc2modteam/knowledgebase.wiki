@@ -64,7 +64,7 @@ status, err = pcall(function()
     end)
 
 if not status then
-    print(err)
+    print(string.format("error - %s", err))
 end
 ```
 
