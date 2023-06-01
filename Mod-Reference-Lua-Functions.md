@@ -73,16 +73,18 @@ Gets the [Position](#Position) object for the vehicle
 
 ## Position
 
-Represent a 3d map location, lat, long, altitude
+Represent a 3d map location. 
+
+Note, when obtains from a Vehicle object,  x is latitude, y is altitude and z is longitude.  Position objects obtained for waypoints on the holomap seem to swap y and z.
 
 ### float = p:x()
 
-Gets the latitude (north-south) as a float
+Gets x as a float
 
 ### float = p:z()
 
-Gets the longditude (east-west) as a float
+Gets y as a float
 
 ### float = p:y()
 
-Gets the altitude above sea level as a float
+Gets z as a float
