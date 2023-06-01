@@ -4,6 +4,13 @@
 
 These are functions that lua scripts can call to interact with the core C/C++ game process, such as getting the ID or type of the currently controlled vehicle, the angle the current camera is pointing or to issue a production order. Most of these functions are named like `update_*` such as `update_get_camera_heading()`
 
+### e_active_input = update_get_active_input_type()
+
+```
+is_keyboard = update_get_active_input_type() == e_active_input.keyboard
+```
+Will return the current input mode value as one of `e_active_input`
+
 ### string = update_get_loc(locale_id)
 
 ```
