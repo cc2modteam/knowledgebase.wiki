@@ -39,3 +39,23 @@ When called, the current screen/camera is exited. Eg, if you are viewing a camer
 
 ## Vehicle
 
+Vehicle objects are one of the main ways we can interact with the game engine. They have a number of methods that we can use to find their type, location, speed, health, and loadout configuration etc.
+
+### ref = v:get()
+
+Appears alot, I am not sure what this does, it may be a form of locking. It seems related to populating the lua object with up-to-date values from the native engine.
+
+The most common pattern is to skip doing something with the vehicle if this returns `nil`. eg:
+
+```
+if vehicle:get() == nil or g_is_connected == false then
+    update_add_ui_interaction(update_get_loc(e_loc.interaction_cancel), e_game_input.back)
+elseif g_is_map_overlay == false then
+    update_add_ui_interaction(update_get_loc(e_loc.interaction_exit), e_game_input.back)
+end
+```
+
+### e_game_object_type = v:get_definition_index()
+
+Returns the `[e_game_object_type](https://github.com/cc2modteam/knowledgebase/blob/main/reference/lua/scripts/library_enum.lua#:~:text=e_game_object_type)` of the vehicle. 
+
