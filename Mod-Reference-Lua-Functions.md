@@ -4,7 +4,7 @@
 
 These are functions that lua scripts can call to interact with the core C/C++ game process, such as getting the ID or type of the currently controlled vehicle, the angle the current camera is pointing or to issue a production order. Most of these functions are named like `update_*` such as `update_get_camera_heading()`
 
-The functions we know about (because they are in use in the mod dev kit) are recorded [here](https://github.com/cc2modteam/knowledgebase/blob/main/reference/lua/scripts/native_functions.lua)
+The functions we know about (because they are in use in the mod dev kit) are recorded [here](https://github.com/cc2modteam/knowledgebase/blob/main/reference/lua/scripts/native_functions.lua) Some of the more commonly used functions and object types are captured below:
 
 ### e_active_input = update_get_active_input_type()
 
@@ -20,7 +20,7 @@ lang_pause = update_get_loc(e_loc.interaction_pause)
 ```
 Will return the localised string from one of the index values defined in `e_loc`
 
-### vehicle = update_get_screen_vehicle()
+### Vehicle = update_get_screen_vehicle()
 
 Returns the Vehicle object handle for the vehicle that the screen is attached to.
 
