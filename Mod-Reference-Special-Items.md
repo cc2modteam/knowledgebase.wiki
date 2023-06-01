@@ -23,5 +23,6 @@
 | naval Camera             | infinite supply      |                    |
 | naval Flare launcher     | infinite supply      |                    |
 | naval countermeasures    | infinite supply      |                    |
+| Cruise Missile launcher  | infinite supply      |                    |
 
 **By editing the Lua scripts you can attach some items in the loadout screen regardless of stock levels
