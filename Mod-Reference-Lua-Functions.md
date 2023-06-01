@@ -57,5 +57,5 @@ end
 
 ### e_game_object_type = v:get_definition_index()
 
-Returns the `[e_game_object_type](https://github.com/cc2modteam/knowledgebase/blob/main/reference/lua/scripts/library_enum.lua#:~:text=e_game_object_type)` of the vehicle. 
+Returns the [`e_game_object_type`](https://github.com/cc2modteam/knowledgebase/blob/main/reference/lua/scripts/library_enum.lua#:~:text=e_game_object_type) of the vehicle. 
 
