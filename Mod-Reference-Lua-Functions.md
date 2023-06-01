@@ -11,14 +11,14 @@ is_keyboard = update_get_active_input_type() == e_active_input.keyboard
 ```
 Will return the current input mode value as one of `e_active_input`
 
-### string = update_get_loc(locale_id)
+### string = update_get_loc(e_loc)
 
 ```
 lang_pause = update_get_loc(e_loc.interaction_pause)
 ```
 Will return the localised string from one of the index values defined in `e_loc`
 
-### update_play_sound(sound_id)
+### update_play_sound(e_audio_effect_type)
 
 ```
 update_play_sound(e_audio_effect_type.telemetry_2_radar)
