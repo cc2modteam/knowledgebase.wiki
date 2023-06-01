@@ -18,6 +18,10 @@ lang_pause = update_get_loc(e_loc.interaction_pause)
 ```
 Will return the localised string from one of the index values defined in `e_loc`
 
+### vehicle = update_get_screen_vehicle()
+
+Returns the Vehicle object handle for the vehicle that the screen is attached to.
+
 ### update_play_sound(e_audio_effect_type)
 
 ```
@@ -30,3 +34,6 @@ Note, this is only provided when you are on-foot. this function is not mapped wh
 ### update_set_screen_state_exit()
 
 When called, the current screen/camera is exited. Eg, if you are viewing a camera from a vehicle control seat, you are returned to the control screen. If you are on the control screen, you are exited from the screen and remain in the seat.
+
+## Vehicle Objects
+
