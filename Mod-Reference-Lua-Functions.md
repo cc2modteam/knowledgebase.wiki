@@ -59,3 +59,30 @@ end
 
 Returns the [`e_game_object_type`](https://github.com/cc2modteam/knowledgebase/blob/main/reference/lua/scripts/library_enum.lua#:~:text=e_game_object_type) of the vehicle. 
 
+### bool = v:get_is_docked()
+
+Returns true if this vehicle is docked.
+
+### bool = v:get_is_visible()
+
+Returns true the vehicle is visible to the current team.
+
+### Position = v:get_position()
+
+Gets the [Position](#Position) object for the vehicle
+
+## Position
+
+Represent a 3d map location, lat, long, altitude
+
+### float = p:x()
+
+Gets the latitude (north-south) as a float
+
+### float = p:z()
+
+Gets the longditude (east-west) as a float
+
+### float = p:y()
+
+Gets the altitude above sea level as a float
