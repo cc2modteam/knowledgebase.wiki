@@ -22,7 +22,7 @@ Will return the localised string from one of the index values defined in `e_loc`
 
 ### Vehicle = update_get_screen_vehicle()
 
-Returns the Vehicle object handle for the vehicle that the screen is attached to.
+Returns the [Vehicle](#Vehicle) object handle for the vehicle that the screen is attached to.
 
 ### update_play_sound(e_audio_effect_type)
 
