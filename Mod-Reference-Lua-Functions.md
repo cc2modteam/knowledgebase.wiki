@@ -37,5 +37,5 @@ Note, this is only provided when you are on-foot. this function is not mapped wh
 
 When called, the current screen/camera is exited. Eg, if you are viewing a camera from a vehicle control seat, you are returned to the control screen. If you are on the control screen, you are exited from the screen and remain in the seat.
 
-## Vehicle Objects
+## Vehicle
 
