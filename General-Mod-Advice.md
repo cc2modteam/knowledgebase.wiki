@@ -39,3 +39,12 @@ Things that we cannot do (yet) that often are requested.
 * Change unit hitpoints/fuel capacity
 * Create new units
 * Land aircraft on islands / barges / needlefish
+
+Not all screen scripts have access to the same native functions, eg:
+
+| script                        | enter vehicles | play sounds |
+|-------------------------------|----------------|-------------|
+| screen_vehicle_control.lua    | yes            | no          |
+| screen_radar.lua              | no             | yes         |
+| screen_weapons_anti_air.lua   | no             | yes         |
+| vehicle_hud.lua               | no/sorta       | no          |
