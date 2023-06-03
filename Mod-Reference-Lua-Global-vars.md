@@ -3369,10 +3369,6 @@ output:
 		input
 		locked
 		ready
-	g_spectator
-		current_team
-		loaded
-		spectator_team
 	g_tut_is_carrier_selected
 	g_tut_is_context_menu_open
 	g_tut_selected_vehicle_id
@@ -3498,7 +3494,6 @@ output:
 	invlerp
 	invlerp_clamp
 	ipairs
-	is_spectator
 	join_strings
 	lerp
 	lib_imgui
