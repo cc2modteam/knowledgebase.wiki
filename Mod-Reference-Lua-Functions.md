@@ -41,6 +41,8 @@ When called, the current screen/camera is exited. Eg, if you are viewing a camer
 
 Vehicle objects are one of the main ways we can interact with the game engine. They have a number of methods that we can use to find their type, location, speed, health, and loadout configuration etc.
 
+Unfortunately, not all of the scripts are able to access all of the possible vehicle methods. For example, the HUD scripting is unable to read waypoint data from a vehicle.
+
 ### ref = v:get()
 
 Appears alot, I am not sure what this does, it may be a form of locking. It seems related to populating the lua object with up-to-date values from the native engine.
@@ -70,6 +72,14 @@ Returns true the vehicle is visible to the current team.
 ### Position = v:get_position()
 
 Gets the [Position](#Position) object for the vehicle
+
+### int = v:get_waypoint_count()
+
+Get the number of waypoints (does not work in HUD script)
+
+### Waypoint = v:get_waypoint(num)
+
+Get a waypoint (does not work in HUD script)
 
 ## Position
 
