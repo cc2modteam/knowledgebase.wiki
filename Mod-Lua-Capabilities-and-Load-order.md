@@ -12,7 +12,26 @@ Scripts are loaded in the following order:
 
 It helps to think of there being one file made up of the above concatenated in order. Lua loads and processes as it goes. Once loaded the `begin()` function will be called once. 
 
-Then there will be periodic calls to the `input` functions and finally the `update()` function.
+Then there will be periodic calls to the `input` functions and finally the `update()` function.  eg:
+
+```
+# once per screen
+begin()
+
+# once per refresh (slower for non-connected screens)
+input_pointer(hovered, x, y)
+input_scroll(dy)
+input_axis(x, y, z, w)
+update()
+
+# some screens (pause, transmissions) also support input_text when keys are pressed
+input_text(text)
+
+# before a refresh if you press a key
+input_event(event, action)
+
+```
+
 
 # Capabilities
 
