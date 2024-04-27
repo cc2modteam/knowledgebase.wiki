@@ -10,6 +10,10 @@ Scripts are loaded in the following order:
 * library_ui.lua
 * screen/pause/hud script
 
+It helps to think of there being one file made up of the above concatenated in order. Lua loads and processes as it goes. Once loaded the `begin()` function will be called once. 
+
+Then there will be periodic calls to the `input` functions and finally the `update()` function.
+
 # Capabilities
 
 There seem to be four groups of access and support functions open to each lua instance.
