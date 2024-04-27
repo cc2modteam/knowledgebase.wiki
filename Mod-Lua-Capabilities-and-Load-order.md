@@ -28,6 +28,7 @@ There seem to be four groups of access and support functions open to each lua in
 * able to inspect ammunition and health values on all units
 * obtains positions of units using the `vehicle:get_position()` method of vehicle objects
 * cannot view waypoints
+* cannot play sounds
 * can draw on the screen using the triangles interface
 * can change screen background areas to one of the special backgrounds (ocean current, depth etc)
 * can read most of the game settings values (eg key bindings, but also volume settings)
