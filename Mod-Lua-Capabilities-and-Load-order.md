@@ -32,6 +32,7 @@ There seem to be four groups of access and support functions open to each lua in
 
 ## Control Screen
 * able to inspect the x,y position of all objects in the game world (bombs, missiles, ships, aircraft, vehicles, turrets)
+  * can obtain the altitude of units by measuring the vertical distance between a drydock (known alt=0) and the unit
 * able to inspect the hardpoint content of all units (what kind of weapon)
 * able to inspect multiplayer names and who is manually in control of units
 * able to inspect ammunition and health values on all units
