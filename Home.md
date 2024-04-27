@@ -13,6 +13,7 @@ This wiki is intended to serve as a reference for anyone working on [mods](https
  * [[Lua Script Debugging]]
 
  * Mod Reference
+   * [[Mod Lua Capabilities and Load order]] - lua load order and script capabilities
    * [[Mod Reference Lua Functions]] - getting map data, ui output etc
    * [[Mod Reference Units]] - ships, aircraft, vehicles etc
    * [[Mod Reference Attachments]] - cameras, turrets, guns, utility pods
